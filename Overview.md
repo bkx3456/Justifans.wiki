@@ -1,4 +1,5 @@
 # Justifans
+![JUSTIFAN (3)](https://github.com/user-attachments/assets/943c6673-195f-46ff-899b-8db9248ee6b3)
 
 ## What is Justifans
 Justifans is inspired by our personal experiences and observations of friends

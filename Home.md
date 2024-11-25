@@ -12,6 +12,7 @@ fan base, we aim to create a solution that stands out in the market.
 Economics Empowerment: Navigating Sustainable Economies for All
 
 ## Link Figma
-https://www.figma.com/design/BExZp9LomSBhseAIHF2YH6/JastiFans-(Copy)?m=auto&t=MgephPQvQWEXmfGA-6 
+https://www.figma.com/design/BExZp9LomSBhseAIHF2YH6/JastiFans?node-id=1-3478&t=uM1QujM1LQuv0J0f-1
+
 
 
